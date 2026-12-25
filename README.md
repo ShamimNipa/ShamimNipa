@@ -1,5 +1,5 @@
-Hi, I'm a Junior Software Developer 👋
-Dhaka, Bangladesh · Open to opportunities
+**Hi, I'm a Junior Software Developer 👋**
+**Dhaka, Bangladesh · Open to opportunities**
 
 I'm a software developer focused on building web applications, backend APIs, and responsive user interfaces.
 
